@@ -1,0 +1,17 @@
+* Main Properties of Summary Statistics
+
+- Robust: tolatetes outliers  
+- Mergable: can be aggregated across time and metrics
+
+| Statistics     | Robust | Mergable |
+|----------------+--------+----------|
+| mean           | no     | yes      |
+| median         | yes    | no       |
+| truncated mean | yes    | no       |
+|----------------+--------+----------|
+| stddev         | no     | yes      |
+| mad            | ~      | no       |
+| IQR            | yes    | no       |
+|----------------+--------+----------|
+| Percentile     | yes    | no       |
+| Histogram      | yes    | yes      |
