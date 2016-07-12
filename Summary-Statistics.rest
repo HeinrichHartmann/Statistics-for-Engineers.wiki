@@ -1,0 +1,16 @@
+# Desirable Properties of Summary Statistics
+
++--------------+----------------+--------+----------+
+| Type         | Statistics     | Robust | Mergable |
+|--------------+----------------+--------+----------|
+| Central      | mean           | no     | yes      |
+|              | median         | yes    | no       |
+|              | truncated mean | yes    | no       |
+|--------------+----------------+--------+----------|
+| Deviation    | stddev         | no     | yes      |
+|              | mad            | ~      | no       |
+|              | IQR            | yes    | no       |
+|--------------+----------------+--------+----------|
+| Distribution | Percentile     | yes    | no       |
+|              | Histogram      | yes    | yes      |
++--------------+----------------+--------+----------+
