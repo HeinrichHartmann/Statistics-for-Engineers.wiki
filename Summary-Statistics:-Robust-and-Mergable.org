@@ -1,7 +1,4 @@
-* Main Properties of Summary Statistics
-
-- Robust: tolatetes outliers  
-- Mergable: can be aggregated across time and metrics
+*  Key Properties of Monitoring Statistics
 
 | Statistics     | Robust | Mergable |
 |----------------+--------+----------|
@@ -15,3 +12,6 @@
 |----------------+--------+----------|
 | Percentile     | yes    | no       |
 | Histogram      | yes    | yes      |
+
+**Robust** tolatete outliers  
+**Mergable** can be aggregated across time and metrics
